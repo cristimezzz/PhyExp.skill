@@ -1,0 +1,53 @@
+% !TeX program = xelatex
+% Shanghai Jiao Tong University, SJTUTeX course report
+\documentclass[notitlepage,oneside,cjk-font=fandol,zihao=-4]{sjtureport}
+\usepackage{booktabs,tabularx,xcolor,hyperref}
+\geometry{a4paper,left=25mm,right=25mm,top=26mm,bottom=23mm,nohead,footskip=12mm}
+\input{metadata}
+\hypersetup{hidelinks,pdftitle={\ExpTitle},pdfauthor={\ExpName}}
+\title{\ExpTitle}
+\author{\ExpName}
+\subject{\ExpCourse}
+\date{\ExpDate}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[L]{\small \ExpClass\quad \ExpName}
+\fancyfoot[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{1.6pt}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\setlength{\abovedisplayshortskip}{4pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\renewcommand{\thefigure}{\arabic{figure}}
+\renewcommand{\thetable}{\arabic{table}}
+\renewcommand{\theequation}{\arabic{equation}}
+\captionsetup{hypcap=false,font=small,labelfont=bf,labelsep=quad,skip=4pt}
+\newcommand{\major}[1]{\par\addvspace{9pt}\noindent{\sffamily\bfseries\zihao{4}#1}\par\nobreak\vspace{2pt}}
+\newcommand{\minor}[1]{\par\addvspace{7pt}\noindent{\sffamily\bfseries\zihao{-4}#1}\par\nobreak}
+\newcommand{\lead}[1]{{\sffamily\bfseries #1}\quad}
+\newcommand{\graph}[2]{\par\addvspace{5pt}\begingroup\centering\includegraphics[width=.99\linewidth]{figures/#1.pdf}\par\vspace{-4pt}\captionof{figure}{#2}\endgroup\par}
+\newcommand{\tabtitle}[1]{\par\addvspace{7pt}\begingroup\centering\captionof{table}{#1}\fontsize{10.5bp}{15.4bp}\selectfont\renewcommand{\arraystretch}{1.03}}
+\newcommand{\tabend}{\par\endgroup\vspace{4pt}}
+\raggedbottom
+\emergencystretch=2em
+\linespread{1.0}
+\begin{document}
+\fontsize{11bp}{18bp}\selectfont
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\setlength{\abovedisplayshortskip}{4pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\vspace*{-10mm}
+\thispagestyle{empty}
+\noindent\IfFileExists{figures/sjtu-mark.pdf}{\includegraphics[height=10.5mm]{figures/sjtu-mark.pdf}}{\rule{0pt}{10.5mm}}\hfill
+{\sffamily \ExpCourse\quad 实验报告\ExpNumber}\par
+\vspace{7pt}
+{\centering\sffamily\bfseries\zihao{2}\ExpTitle\par}
+\vspace{6pt}
+\noindent{\small 班级\enspace \ExpClass\hfill 姓名\enspace \ExpName\hfill 学号\enspace \ExpID\hfill 实验日期\enspace \ExpDate}\par
+\vspace{-5pt}\noindent{\rule{\linewidth}{.55pt}}\par
+\input{body}
+\end{document}

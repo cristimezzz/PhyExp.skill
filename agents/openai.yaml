@@ -1,0 +1,4 @@
+interface:
+  display_name: "PhyExp · 物理实验报告"
+  short_description: "从手写记录到实验报告，完成数据复核、拟合绘图与交大或自定义模板排版"
+  default_prompt: "请用 $phyexp 根据实验讲义和记录生成完整报告、数据表、复算代码和 PDF。"
