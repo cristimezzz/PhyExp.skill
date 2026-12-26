@@ -9,6 +9,8 @@ description: 撰写、复算、修改大学物理实验报告，或将物理实�
 
 先确认能否读取配套文件、执行代码、编译和检查 PDF。能力受限时完成可做的部分，列出未运行、未生成及待核实的项目，不能声称已通过验证。安装与资源缺失见[接入指南](references/installation.md)。
 
+编译 LaTeX 报告需要 TeX 发行版。安装验证及首次编译前，按 [TeX 环境](references/installation.md#tex-环境) 检查实际编译环境。默认运行 `xelatex --version`，自定义模板按指定引擎检查。缺少发行版时主动提示用户安装，按操作系统给出推荐名称、官方下载入口、教育网联合镜像站（CERNET）直链和验证方法。仅缺宏包时提示补装相应组件。无法执行检查时说明未验证。单独转录、复算或绘图无需检查 TeX。
+
 1. 按 [材料与转录](references/workflow.md) 盘点本次实验的要求、实测证据和版本。先确定数据来源、单位及疑点，再选模型。关键歧义影响结果时集中询问，先做独立部分。不得用模拟值、理论值或旧实验数据补齐实测记录。
 2. 按 [数据处理](references/data-processing.md) 编写本次实验可复跑的分析脚本，按 [绘图](references/plotting.md) 生成图。表格、图和正文共用同一份计算结果。需要线性拟合时可借鉴 [模拟案例](examples/analyze.py)，勿照搬其模型。
 3. 依照 [写作](references/writing.md) 把证据组织成报告。按 [排版](references/formatting.md) 选择模板。明确指定的模板优先，否则复制 [交大模板](assets/templates/sjtu/main.tex) 到本次实验的独立工作目录。保留原始材料和既有定稿，勿在 Skill 目录内写入个人数据。

@@ -9,6 +9,22 @@ root = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("output", type=Path)
 args = parser.parse_args()
+if not shutil.which("xelatex"):
+    if sys.platform == "darwin":
+        distribution = "MacTeX https://tug.org/mactex/mactex-download.html"
+        mirror = "mac/mactex/MacTeX.pkg"
+    elif sys.platform == "win32":
+        distribution = "TeX Live https://tug.org/texlive/windows.html"
+        mirror = "texlive/tlnet/install-tl-windows.exe"
+    else:
+        distribution = "TeX Live https://tug.org/texlive/quickinstall.html"
+        mirror = "texlive/tlnet/install-tl-unx.tar.gz"
+    parser.error(
+        "未找到 xelatex。完整示例需要 TeX 发行版，请检查当前环境的 PATH。\n"
+        f"若尚未安装，推荐以下发行版，任选一个入口。\n官方下载 {distribution}\n"
+        f"教育网联合镜像站 https://mirrors.cernet.edu.cn/CTAN/systems/{mirror}\n"
+        "重启终端后运行 xelatex --version 验证，再重试。"
+    )
 args.output.mkdir(parents=True, exist_ok=False)
 for mode in ("sjtu", "custom"):
     project = args.output / mode
