@@ -108,4 +108,4 @@ python3 -m venv .venv
 
 ## 许可证
 
-本项目采用 [MIT + No Capture License（MITNC-1.1）](LICENSE)。
+本项目采用 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)。
