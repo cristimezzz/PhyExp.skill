@@ -6,6 +6,7 @@
   <a href="references/installation.md"><img src="https://img.shields.io/badge/Agent-Skills-0F766E?style=flat-square" alt="Agent Skills 安装指南" /></a>
   <a href="#运行模拟示例"><img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python 3.10+" /></a>
   <a href="references/formatting.md"><img src="https://img.shields.io/badge/TeX-XeLaTeX-008080?style=flat-square&amp;logo=latex&amp;logoColor=white" alt="XeLaTeX 排版说明" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MITNC--1.0-blue?style=flat-square" alt="MITNC-1.0 许可证" /></a>
   <a href="https://github.com/cristimezzz/PhyExp.skill/commits/main/"><img src="https://img.shields.io/github/last-commit/cristimezzz/PhyExp.skill?style=flat-square" alt="GitHub 最近提交" /></a>
 </p>
 
