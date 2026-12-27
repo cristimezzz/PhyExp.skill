@@ -105,3 +105,7 @@ python3 -m venv .venv
 输出目录须尚不存在。`build/demo/sjtu` 和 `build/demo/custom` 各含一份模拟伏安练习、工作簿、矢量图与独立源工程。两份示例使用相同的五组模拟数据，自由截距拟合得到 99.70 Ω，强制过原点得到 100.11 Ω。示例解释两者为何相差 0.41 Ω，并提出独立零点测量方案。计算、图表与正文同步更新，真实实验的模型、误差评定与章节由 Skill 按材料确定。
 
 在任一示例工程中用安装过上述依赖的 Python 运行 `python analyze.py`，再运行两遍 `xelatex -no-shell-escape -halt-on-error main.tex` 即可复算并重排。分析脚本会覆盖该示例目录中的派生文件。
+
+## 许可证
+
+本项目采用 [MIT + No Capture License（MITNC-1.1）](LICENSE)。
